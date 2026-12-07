@@ -1,5 +1,11 @@
 [
   {
+    "title": "Arabic Numbers Just Got a Software Passport, and That Matters for English Readers",
+    "slug": "arabic-numbers-just-got-a-software-passport-and-that-matters-for-english-readers",
+    "date": "2026-12-07",
+    "body": "The Arabic numeral system built every price tag, every street address, every phone number you have ever memorized. So when a package called wiqa lands on PyPI — a software library depot that coders use to build real applications — and it carries tools for processing Arabic-script numerals and text, that is not a niche programmer story. That is a language story with teeth.\n\nI once sat next to a translator at a conference in Chicago who told me the hardest part of her job was not words. It was numbers. The way numerals shift shape and direction across writing systems scrambles software so badly that whole apps just break and spit garbage back at users.\n\nThe Arabic numeral forms that wiqa handles are not the ones Americans call Arabic numerals — those 1-2-3 digits are actually Western. The genuine Eastern Arabic numerals look different, flow right to left, and get mangled constantly by software built for English-first environments. This is the quiet prejudice baked into most text-handling code.\n\nAnd English speakers should care because the web does not stop at the Atlantic coast, and the tools that process other scripts eventually shape how translation reaches American screens, how imported apps behave, how global commerce actually gets"
+  },
+  {
     "title": "Jeff Koinange Broke Through in Kalenjin and Kenyans Lost Their Minds",
     "slug": "jeff-koinange-broke-through-in-kalenjin-and-kenyans-lost-their-minds",
     "date": "2026-12-05",
