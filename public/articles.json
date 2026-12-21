@@ -1,5 +1,11 @@
 [
   {
+    "title": "The Dollar Sign Was Never Just Money",
+    "slug": "the-dollar-sign-was-never-just-money",
+    "date": "2026-12-21",
+    "body": "Regular expressions have their own grammar, their own syntax, their own peculiar logic — and most people who use them have no idea what the symbols actually mean when you strip away the code. The dollar sign is one of the stranger cases. In everyday American writing, that symbol means money, full stop. But in the weird grammar of regular expressions, it means something closer to silence. It marks the end of a line. Not a word, not a character — the boundary itself.\n\nI once spent forty minutes debugging a script because I forgot that a dollar sign in a pattern does not care about your intentions.\n\nThat gap between what a symbol means on a receipt versus what it means inside a search pattern is exactly the kind of linguistic drift that never makes the news. Symbols migrate. They pick up new jobs in new contexts, and nobody issues a memo. The ampersand used to be a full letter — taught to schoolchildren, recited at the end of the alphabet. Now it is shorthand for a conjunction most people write out anyway. The dollar sign made the same kind of jump, from representing value to representing position in a string of text, and that is a genuinely weird thing to happen to"
+  },
+  {
     "title": "My Way: The Song That Swallowed Three Languages and Spit Out a Legend",
     "slug": "my-way-the-song-that-swallowed-three-languages-and-spit-out-a-legend",
     "date": "2026-12-19",
